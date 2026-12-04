@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+results/.mplconfig/
+results/.cache/
+results/.word_counts.sqlite
+results/.word_counts.sqlite-*
+*.part

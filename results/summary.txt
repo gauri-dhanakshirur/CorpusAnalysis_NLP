@@ -1,0 +1,11 @@
+Preliminary current-run statistics
+Raw whitespace fields (cleaned-text file): 16427497
+Refined Kannada tokens (from ranked frequency table): 15868929
+Unique types: 1325096
+Type-token ratio: 0.083503
+Mean word length (approximate codepoint count, frequency-weighted): 6.389
+Sentence file lines: 839539
+Kannada tokens found in sentence file: 8452401
+Sentence file mismatch: 8452401 tokens vs 15868929 in ranked frequency table; sentence-length metrics are not reported as final.
+Data-quality note: residual MediaWiki infobox/table markup remains in the cleaned text.
+Plot note: current PNGs predate category-link cleanup and should be treated as earlier-pass illustrations.
