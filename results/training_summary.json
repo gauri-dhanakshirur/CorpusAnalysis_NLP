@@ -1,0 +1,20 @@
+{
+  "best_model": "LogisticRegression",
+  "selection_metric": "validation macro F1, with validation weighted F1 and validation subset accuracy as tie-breakers",
+  "test_metrics": {
+    "subset_accuracy": 0.26898175397292523,
+    "macro_precision": 0.4658596884928892,
+    "macro_recall": 0.6241002138501931,
+    "macro_f1": 0.52026495927749,
+    "weighted_precision": 0.5146962739591133,
+    "weighted_recall": 0.7007772020725389,
+    "weighted_f1": 0.583795305201294
+  },
+  "category_count": 88,
+  "train_articles": 13439,
+  "validation_articles": 1658,
+  "test_articles": 1699,
+  "feature_count": 50000,
+  "threshold_selected_on_validation": 0.5,
+  "test_used_for_threshold_tuning": false
+}

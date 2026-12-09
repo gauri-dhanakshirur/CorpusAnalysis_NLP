@@ -1,0 +1,13 @@
+Kannada Wikipedia category recovery
+Source dump: data/raw/knwiki-latest-pages-articles.xml.bz2
+Page scope: namespace 0, non-redirect pages with non-empty latest revision text
+Category source: explicit [[Category:...]] and [[ವರ್ಗ:...]] links in wikitext
+Note: categories supplied only through template transclusion are not included.
+Articles written: 37475
+Articles with one or more explicit categories: 34194
+Articles without explicit categories: 3281
+Unique explicit categories: 21209
+Unique non-empty page IDs: 37475
+Article dataset: data/articles_with_categories.jsonl.gz
+Metadata index: data/article_categories.tsv
+Category frequencies: results/category_frequencies.tsv

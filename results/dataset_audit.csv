@@ -1,0 +1,14 @@
+metric,value,notes
+source_articles,37475,All article records from the recovered aligned JSONL.
+articles_after_text_filter_and_dedup,33165,At least 20 Kannada-script tokens; exact and conservative near-duplicates removed.
+removed_short_or_low_Kannada_articles,3123,Below Kannada token threshold.
+removed_exact_duplicate_articles,49,SHA-256 hash of normalized cleaned text.
+removed_near_duplicate_articles,1138,Four-seed MinHash over word trigrams; >=3/4 minima agree and token lengths differ by no more than 15%.
+distinct_categories_after_text_filter,19951,Explicit category links only.
+selected_categories,88,Minimum support 100 articles before label filtering.
+articles_in_model_dataset,16796,Articles with at least one selected category.
+tokens_in_model_dataset,8830897,Unicode-aware word tokens in cleaned article text.
+train_articles,13439,Iterative multilabel stratification; seed 42.
+validation_articles,1658,Iterative multilabel stratification; seed 43 for holdout split.
+test_articles,1699,Held out from feature fitting and threshold selection.
+unique_categories_in_model_dataset,88,Original Wikipedia labels retained; no hand-created broad labels.
