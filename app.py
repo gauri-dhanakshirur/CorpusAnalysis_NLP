@@ -320,7 +320,8 @@ with dashboard_tab:
 
         with st.expander("Preprocessing audit counts"):
             audit_view = audit.copy()
-            audit_view["value"] = pd.to_numeric(audit_view["value"], errors="ignore")
+            numeric_values = pd.to_numeric(audit_view["value"], errors="coerce")
+            audit_view["value"] = numeric_values.where(numeric_values.notna(), audit_view["value"])
             st.dataframe(audit_view, hide_index=True, use_container_width=True)
         st.info(
             f"Test macro F1 is **{summary['test_metrics']['macro_f1']:.3f}** and subset accuracy is "
