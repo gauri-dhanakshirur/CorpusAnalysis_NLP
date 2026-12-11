@@ -114,7 +114,7 @@ python -m pip install -r requirements.txt
 python -m src.preprocess_classification
 python -m src.train_models
 python -m src.build_phase2_report
-streamlit run app.py
+./.venv/bin/python -m streamlit run app.py
 ```
 
 To guarantee the saved model uses its training version of scikit-learn, launch
@@ -138,9 +138,12 @@ Training fits word unigram/bigram TF-IDF on the training split only, compares
 Multinomial Naive Bayes, Logistic Regression, and LinearSVC, tunes a single
 decision threshold on validation data, and evaluates once on the held-out test
 split. Saved models are in `models/`; evaluation CSVs, text reports, examples,
-and PNG graphs are in `results/`. The app loads the selected saved model and
-shows ranked category suggestions. LinearSVC scores are decision margins, not
-probabilities; the interface labels scores accordingly.
+and PNG graphs are in `results/`. The app's interactive classifier lets users
+change the category cutoff, inspect ranked scores and cleaned text, download
+predictions, and load held-out examples. Its dashboard covers corpus and split
+statistics, model comparisons, category-level precision/recall/F1 and support,
+confusion matrices, and saved test predictions. LinearSVC scores are decision
+margins, not probabilities; the interface labels scores accordingly.
 
 The split is multi-label stratified and fixed-seed. Exact normalized-text
 duplicates and conservative near-duplicates are removed before splitting;
