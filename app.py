@@ -91,6 +91,16 @@ st.markdown(
       [data-testid="stCaptionContainer"] p,
       [data-testid="stDataFrame"] {color: #111827 !important;}
       [data-testid="stTabs"] button {color: #111827 !important;}
+      [data-testid="stSidebar"],
+      [data-testid="stSidebar"] h1,
+      [data-testid="stSidebar"] h2,
+      [data-testid="stSidebar"] h3,
+      [data-testid="stSidebar"] p,
+      [data-testid="stSidebar"] label,
+      [data-testid="stSidebar"] span,
+      [data-testid="stSidebar"] [data-testid="stMarkdownContainer"],
+      [data-testid="stSidebar"] [data-testid="stCaptionContainer"] {color: #ffffff !important;}
+      [data-testid="stSidebar"] svg {fill: #ffffff !important; color: #ffffff !important;}
       .hero-note {color: #626b7b; font-size: 1rem; margin-top: -0.5rem;}
       div[data-testid="stTabs"] button {font-weight: 600;}
     </style>
