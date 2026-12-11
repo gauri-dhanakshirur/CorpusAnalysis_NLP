@@ -77,7 +77,20 @@ st.markdown(
     <style>
       .block-container {padding-top: 1.4rem; padding-bottom: 2.5rem; max-width: 1500px;}
       [data-testid="stMetric"] {background: #f5f7fb; border: 1px solid #e7eaf1;
-        padding: 14px 16px; border-radius: 12px;}
+        padding: 14px 16px; border-radius: 12px; color: #111827 !important;}
+      [data-testid="stMetric"] label,
+      [data-testid="stMetricLabel"],
+      [data-testid="stMetricValue"],
+      [data-testid="stMetricDelta"] {color: #111827 !important;}
+      [data-testid="stMetric"] [data-testid="stMarkdownContainer"],
+      [data-testid="stMetric"] [data-testid="stMarkdownContainer"] p,
+      [data-testid="stMetric"] svg {color: #111827 !important; fill: #111827 !important;}
+      [data-testid="stWidgetLabel"],
+      [data-testid="stWidgetLabel"] p,
+      [data-testid="stCaptionContainer"],
+      [data-testid="stCaptionContainer"] p,
+      [data-testid="stDataFrame"] {color: #111827 !important;}
+      [data-testid="stTabs"] button {color: #111827 !important;}
       .hero-note {color: #626b7b; font-size: 1rem; margin-top: -0.5rem;}
       div[data-testid="stTabs"] button {font-weight: 600;}
     </style>
